@@ -1,0 +1,49 @@
+body {
+  background-color: black;
+  text-align: center;
+  padding: 5px;
+  position: relative;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+.card {
+  background-color: rgb(32, 32, 32);
+  color: white;
+  width: 400px;
+  height: 600px;
+  text-align: center;
+  border-radius: 10px;
+  position: absolute;
+  margin-top: 5%;
+  left: 35%;
+}
+.card .info .image {
+  margin-bottom: 50px;
+}
+.card .info .image .photo {
+  border-radius: 50%;
+  width: 30%;
+}
+.card .info .title .nation {
+  color: yellow;
+}
+.card .buttons {
+  text-align: center;
+}
+
+.card .buttons .btn {
+  display: block;
+  width: 300px;
+  height: 40px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 14px;
+  margin-left: 13%;
+  background-color: rgb(51, 50, 50);
+  color: white;
+  transition: all 1s;
+}
+
+.card .buttons .btn:hover {
+  background-color: yellow;
+  color: black;
+}
